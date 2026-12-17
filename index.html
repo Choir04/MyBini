@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Our Little Universe — A private digital love journal, timeline, memories gallery, and letters created for two.">
+    <title>Our Little Universe — A Little Universe Created by Two Hearts</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+    <!-- Google Fonts: Playfair Display & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Skip Link for Accessibility -->
+    <a class="skip-to-content" href="#main-content">Skip to main content</a>
+
+    <!-- ===================================================================
+         A. OPENING EXPERIENCE (DIGITAL ENVELOPE INTRO)
+         =================================================================== -->
+    <div id="intro-overlay" class="intro-overlay" role="dialog" aria-modal="true" aria-labelledby="intro-heading" hidden>
+        <div class="intro-backdrop" aria-hidden="true"></div>
+
+        <div class="intro-stage">
+            <p id="intro-eyebrow" class="eyebrow">For Two Hearts Only</p>
+
+            <!-- Interactive Envelope -->
+            <div id="intro-envelope" class="intro-envelope" aria-hidden="true">
+                <div class="envelope-back"></div>
+                <div class="envelope-letter-peek">
+                    <span class="peek-line"></span>
+                    <span class="peek-line short"></span>
+                </div>
+                <div class="envelope-front"></div>
+                <div class="envelope-flap"></div>
+                <div class="envelope-seal" id="intro-seal">C &amp; Y</div>
+            </div>
+
+            <h1 id="intro-heading" class="intro-title">A Little Something For You</h1>
+            <p id="intro-subtext" class="intro-subtext">
+                A quiet place holding our favorite memories, letters, and every second we share.
+            </p>
+
+            <div class="intro-actions">
+                <button type="button" id="open-heart-btn" class="btn btn-primary">
+                    <span>Open My Heart</span>
+                    <span class="btn-heart" aria-hidden="true">&#10084;</span>
+                </button>
+                <button type="button" id="skip-intro-btn" class="btn-text">
+                    Skip Intro
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================
+         SITE HEADER & NAVIGATION
+         =================================================================== -->
+    <header class="site-header" id="site-header">
+        <div class="container header-inner">
+            <a href="#hero" class="brand-logo" aria-label="Our Little Universe Home">
+                <span class="brand-mark" aria-hidden="true">&#10022;</span>
+                <span class="brand-name" id="brand-site-title">Our Little Universe</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Primary Navigation">
+                <ul class="nav-list" id="nav-list">
+                    <li><a href="#counter" class="nav-link">Our Time</a></li>
+                    <li><a href="#story" class="nav-link">Our Story</a></li>
+                    <li><a href="#memories" class="nav-link">Memories</a></li>
+                    <li><a href="#letter" class="nav-link">Love Letter</a></li>
+                    <li><a href="#music" class="nav-link">Our Song</a></li>
+                    <li><a href="#future" class="nav-link">Our Future</a></li>
+                </ul>
+            </nav>
+
+            <button
+                type="button"
+                id="mobile-menu-toggle"
+                class="mobile-menu-toggle"
+                aria-label="Toggle navigation menu"
+                aria-expanded="false"
+                aria-controls="mobile-nav-drawer"
+            >
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-nav-drawer" class="mobile-nav-drawer" hidden>
+            <nav aria-label="Mobile Navigation">
+                <ul class="mobile-nav-list">
+                    <li><a href="#counter" class="mobile-nav-link">Our Time</a></li>
+                    <li><a href="#story" class="mobile-nav-link">Our Story</a></li>
+                    <li><a href="#memories" class="mobile-nav-link">Memories</a></li>
+                    <li><a href="#letter" class="mobile-nav-link">Love Letter</a></li>
+                    <li><a href="#music" class="mobile-nav-link">Our Song</a></li>
+                    <li><a href="#future" class="mobile-nav-link">Our Future</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===================================================================
+         MAIN CONTENT
+         =================================================================== -->
+    <main id="main-content">
+        <!-- ===============================================================
+             B. HERO SECTION
+             =============================================================== -->
+        <section id="hero" class="hero-section">
+            <!-- Subtle Floating Hearts Layer -->
+            <div class="floating-hearts-layer" id="floating-hearts" aria-hidden="true"></div>
+
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <p class="eyebrow" id="hero-eyebrow">Our Private Digital Journal</p>
+
+                    <h1 class="hero-names" id="hero-names">
+                        <span id="partner-one-name">Choirul Yani</span>
+                        <span class="hero-ampersand" aria-hidden="true">&amp;</span>
+                        <span id="partner-two-name">Yusfah Binti Alviah</span>
+                    </h1>
+
+                    <p class="hero-tagline" id="hero-tagline">
+                        A little universe, created by two hearts.
+                    </p>
+
+                    <blockquote class="hero-quote" id="hero-quote">
+                        “Among billions of people, I'm glad the universe brought me to you.”
+                    </blockquote>
+
+                    <div class="hero-cta-group">
+                        <a href="#story" class="btn btn-primary">Explore Our Story</a>
+                        <a href="#letter" class="btn btn-secondary">Read My Letter</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal reveal-delay-1">
+                    <figure class="hero-photo-frame" id="hero-photo-frame">
+                        <div class="hero-photo-inner">
+                            <img
+                                id="hero-image"
+                                src="assets/images/couple.jpg"
+                                alt="Potret romantis pasangan berjalan berdua saat senja"
+                                loading="eager"
+                            >
+                            <div class="image-placeholder-fallback" hidden>
+                                <span class="placeholder-icon" aria-hidden="true">&#10084;</span>
+                                <p class="placeholder-text">Our Portrait</p>
+                            </div>
+                        </div>
+                        <figcaption class="hero-photo-caption">
+                            <span id="hero-date-badge">Since August 29, 2026</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <a href="#counter" class="scroll-cue" aria-label="Scroll to Love Counter">
+                <span class="scroll-cue-label">Scroll</span>
+                <span class="scroll-cue-line" aria-hidden="true"></span>
+            </a>
+        </section>
+
+        <!-- ===============================================================
+             C. LOVE COUNTER SECTION
+             =============================================================== -->
+        <section id="counter" class="counter-section section-spacing">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="eyebrow">Every Second Together</p>
+                    <h2 class="section-title">Counting Our Moments</h2>
+                    <p class="section-subtitle" id="counter-subtitle">
+                        Time measured not just in days, but in quiet smiles and shared chapters.
+                    </p>
+                </div>
+
+                <div class="counter-card reveal" role="region" aria-label="Relationship duration counter">
+                    <div class="counter-top-meta">
+                        <span class="heartbeat-dot" aria-hidden="true">&#10084;</span>
+                        <span id="counter-date-label">Together since August 29, 2026</span>
+                    </div>
+
+                    <div class="counter-grid" aria-live="off">
+                        <div class="counter-unit">
+                            <span class="counter-number" id="counter-days">0</span>
+                            <span class="counter-label">Days</span>
+                        </div>
+                        <div class="counter-divider" aria-hidden="true"></div>
+                        <div class="counter-unit">
+                            <span class="counter-number" id="counter-hours">00</span>
+                            <span class="counter-label">Hours</span>
+                        </div>
+                        <div class="counter-divider" aria-hidden="true"></div>
+                        <div class="counter-unit">
+                            <span class="counter-number" id="counter-minutes">00</span>
+                            <span class="counter-label">Minutes</span>
+                        </div>
+                        <div class="counter-divider" aria-hidden="true"></div>
+                        <div class="counter-unit">
+                            <span class="counter-number" id="counter-seconds">00</span>
+                            <span class="counter-label">Seconds</span>
+                        </div>
+                    </div>
+
+                    <p class="counter-status-note" id="counter-status-note" hidden></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===============================================================
+             D. OUR STORY / TIMELINE SECTION
+             =============================================================== -->
+        <section id="story" class="story-section section-spacing">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="eyebrow">Chapters Of Us</p>
+                    <h2 class="section-title">Our Story</h2>
+                    <p class="section-subtitle">
+                        The milestones, quiet turning points, and gentle memories that shaped who we are.
+                    </p>
+                </div>
+
+                <div class="timeline-wrapper">
+                    <div class="timeline-spine" aria-hidden="true"></div>
+                    <ol class="timeline-list" id="timeline-list">
+                        <!-- Dynamically populated from TIMELINE_DATA in js/config.js -->
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===============================================================
+             E. OUR MEMORIES / GALLERY SECTION
+             =============================================================== -->
+        <section id="memories" class="memories-section section-spacing">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="eyebrow">Captured Moments</p>
+                    <h2 class="section-title">Our Memories</h2>
+                    <p class="section-subtitle">
+                        Frames of laughter, quiet mornings, and journeys we hold close.
+                    </p>
+                </div>
+
+                <!-- Category Filters -->
+                <div class="gallery-filters reveal" role="group" aria-label="Filter memories by category">
+                    <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+                        All Memories
+                    </button>
+                    <button type="button" class="filter-btn" data-filter="first-moments" aria-pressed="false">
+                        First Moments
+                    </button>
+                    <button type="button" class="filter-btn" data-filter="adventures" aria-pressed="false">
+                        Adventures
+                    </button>
+                    <button type="button" class="filter-btn" data-filter="special-days" aria-pressed="false">
+                        Special Days
+                    </button>
+                </div>
+
+                <!-- Dynamic Editorial Photo Grid -->
+                <div class="gallery-grid" id="gallery-grid">
+                    <!-- Dynamically populated from GALLERY_DATA in js/config.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ===============================================================
+             F. LOVE LETTER SECTION
+             =============================================================== -->
+        <section id="letter" class="letter-section section-spacing">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="eyebrow">Words Kept For You</p>
+                    <h2 class="section-title">A Love Letter</h2>
+                    <p class="section-subtitle">
+                        Some feelings deserve to be written down and revisited whenever you miss me.
+                    </p>
+                </div>
+
+                <div class="letter-card-stage reveal">
+                    <div class="letter-preview-envelope">
+                        <div class="letter-envelope-flap" aria-hidden="true"></div>
+                        <div class="letter-seal-badge" id="letter-preview-seal" aria-hidden="true">C &amp; Y</div>
+                        <div class="letter-preview-body">
+                            <p class="letter-preview-meta" id="letter-preview-meta">Private Note</p>
+                            <h3 class="letter-preview-heading" id="letter-preview-greeting">Dear My Love,</h3>
+                            <p class="letter-preview-excerpt">
+                                Sealed with quiet gratitude and every memory we have made so far.
+                            </p>
+                            <button type="button" id="open-letter-btn" class="btn btn-primary">
+                                Open Love Letter
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===============================================================
+             G. MUSIC PLAYER SECTION
+             =============================================================== -->
+        <section id="music" class="music-section section-spacing">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="eyebrow">Our Soundtrack</p>
+                    <h2 class="section-title">A Song For Two</h2>
+                    <p class="section-subtitle">
+                        Press play whenever you want our little universe to have a gentle melody.
+                    </p>
+                </div>
+
+                <div class="music-player-card reveal" id="music-player-card">
+                    <div class="music-disc-column">
+                        <div class="vinyl-disc" id="vinyl-disc" aria-hidden="true">
+                            <div class="vinyl-grooves"></div>
+                            <div class="vinyl-center">
+                                <span class="vinyl-heart">&#10084;</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="music-controls-column">
+                        <div class="music-meta-row">
+                            <div>
+                                <p class="music-label">Now Selected</p>
+                                <h3 class="music-title" id="music-title">Our Favorite Song</h3>
+                                <p class="music-artist" id="music-artist">A Quiet Melody For Two</p>
+                            </div>
+
+                            <!-- Music Visualizer Bars -->
+                            <div class="music-visualizer" id="music-visualizer" aria-hidden="true">
+                                <span class="vis-bar"></span>
+                                <span class="vis-bar"></span>
+                                <span class="vis-bar"></span>
+                                <span class="vis-bar"></span>
+                                <span class="vis-bar"></span>
+                            </div>
+                        </div>
+
+                        <!-- Seek Progress -->
+                        <div class="music-progress-wrap">
+                            <label for="music-progress" class="sr-only">Song progress</label>
+                            <input
+                                type="range"
+                                id="music-progress"
+                                class="music-range"
+                                min="0"
+                                max="100"
+                                value="0"
+                                step="0.1"
+                                aria-label="Seek song position"
+                            >
+                            <div class="music-time-row">
+                                <span id="music-current-time">0:00</span>
+                                <span id="music-duration">0:00</span>
+                            </div>
+                        </div>
+
+                        <!-- Playback & Volume Controls -->
+                        <div class="music-actions-row">
+                            <button
+                                type="button"
+                                id="music-play-btn"
+                                class="btn-play-toggle"
+                                aria-label="Play music"
+                                aria-pressed="false"
+                            >
+                                <span class="icon-play" aria-hidden="true">&#9654;</span>
+                                <span class="icon-pause" aria-hidden="true" hidden>&#10074;&#10074;</span>
+                                <span class="play-btn-label" id="music-play-label">Play Song</span>
+                            </button>
+
+                            <div class="volume-control">
+                                <button
+                                    type="button"
+                                    id="music-mute-btn"
+                                    class="btn-icon-subtle"
+                                    aria-label="Mute or unmute volume"
+                                    aria-pressed="false"
+                                >
+                                    <span id="volume-icon" aria-hidden="true">&#128266;</span>
+                                </button>
+                                <label for="music-volume" class="sr-only">Volume</label>
+                                <input
+                                    type="range"
+                                    id="music-volume"
+                                    class="volume-range"
+                                    min="0"
+                                    max="1"
+                                    step="0.05"
+                                    value="0.7"
+                                    aria-label="Music volume"
+                                >
+                            </div>
+                        </div>
+
+                        <!-- Friendly Audio Error/Notice -->
+                        <p class="music-notice" id="music-notice" role="status" hidden></p>
+                    </div>
+
+                    <audio id="bg-audio" preload="metadata"></audio>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===============================================================
+             H. OUR FUTURE SECTION
+             =============================================================== -->
+        <section id="future" class="future-section section-spacing">
+            <div class="container">
+                <div class="section-header reveal">
+                    <p class="eyebrow">Looking Ahead</p>
+                    <h2 class="section-title">Our Future</h2>
+                    <p class="section-subtitle">
+                        Places we dream of seeing, small traditions we want to build, and promises still unfolding.
+                    </p>
+                </div>
+
+                <div class="future-grid" id="future-grid">
+                    <!-- Dynamically populated from FUTURE_DREAMS in js/config.js -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================================================================
+         I. FOOTER
+         =================================================================== -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span class="footer-ornament" aria-hidden="true">&#10022; &#10084; &#10022;</span>
+            <p class="footer-primary">Made with love, for us.</p>
+            <p class="footer-secondary">Every moment with you is a story worth keeping.</p>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">
+                    &copy; <span id="footer-year">2026</span>
+                    <span id="footer-couple-names">Choirul Yani &amp; Yusfah Binti Alviah</span> &middot; Our Little Universe
+                </p>
+                <button type="button" id="replay-intro-btn" class="btn-text footer-replay-btn">
+                    Replay Opening Envelope
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================
+         LIGHTBOX MODAL (FOR GALLERY)
+         =================================================================== -->
+    <div id="lightbox-modal" class="modal lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+        <div class="modal-backdrop" data-close-lightbox="true"></div>
+        <div class="lightbox-dialog">
+            <button type="button" id="lightbox-close" class="modal-close-btn" aria-label="Close photo preview">
+                &times;
+            </button>
+
+            <button type="button" id="lightbox-prev" class="lightbox-nav-btn prev" aria-label="Previous photo">
+                &#8592;
+            </button>
+
+            <figure class="lightbox-figure">
+                <div class="lightbox-image-wrap">
+                    <img id="lightbox-img" src="" alt="">
+                    <div id="lightbox-placeholder" class="image-placeholder-fallback lightbox-fallback" hidden>
+                        <span class="placeholder-icon" aria-hidden="true">&#10084;</span>
+                        <p class="placeholder-text">Memory photo unavailable</p>
+                    </div>
+                </div>
+                <figcaption class="lightbox-meta">
+                    <span class="lightbox-category" id="lightbox-category"></span>
+                    <p class="lightbox-caption" id="lightbox-caption"></p>
+                    <p class="lightbox-date" id="lightbox-date"></p>
+                    <p class="lightbox-counter" id="lightbox-counter">1 / 6</p>
+                </figcaption>
+            </figure>
+
+            <button type="button" id="lightbox-next" class="lightbox-nav-btn next" aria-label="Next photo">
+                &#8594;
+            </button>
+        </div>
+    </div>
+
+    <!-- ===================================================================
+         LOVE LETTER MODAL
+         =================================================================== -->
+    <div id="letter-modal" class="modal letter-modal" role="dialog" aria-modal="true" aria-labelledby="letter-modal-greeting" hidden>
+        <div class="modal-backdrop" data-close-letter="true"></div>
+        <div class="letter-paper-dialog" id="letter-paper-dialog">
+            <button type="button" id="letter-close-btn" class="modal-close-btn" aria-label="Close love letter">
+                &times;
+            </button>
+
+            <div class="letter-paper-inner">
+                <div class="letter-paper-header">
+                    <span class="letter-paper-seal" id="letter-modal-seal" aria-hidden="true">C &amp; Y</span>
+                    <p class="letter-paper-date" id="letter-modal-date">Written from the quietest corner of my heart</p>
+                </div>
+
+                <h3 class="letter-paper-greeting" id="letter-modal-greeting">Dear My Love,</h3>
+
+                <div class="letter-paper-body" id="letter-modal-body">
+                    <!-- Paragraphs populated from CONFIG.letter.content -->
+                </div>
+
+                <div class="letter-paper-footer">
+                    <p class="letter-paper-closing" id="letter-modal-closing">Always &amp; Forever,</p>
+                    <p class="letter-paper-signature" id="letter-modal-signature">With All My Love</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/config.js"></script>
+    <script src="js/counter.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="js/music.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
